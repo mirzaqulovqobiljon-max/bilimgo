@@ -1,0 +1,1 @@
+@import url('/arena.css');.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.options button{font-size:1.4rem}.brand{font-weight:900}.brand b{color:#36e4fc}#game{padding:20px;border-radius:18px;background:#131d30}.tile span,.tag{padding:10px;color:#a6b7d2}.tile strong{padding:10px}#question{font-size:2rem}
