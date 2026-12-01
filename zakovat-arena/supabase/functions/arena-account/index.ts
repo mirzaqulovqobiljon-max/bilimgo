@@ -13,7 +13,7 @@ async function api(path:string,key:string,method='GET',body?:unknown,token?:stri
   else if(key.startsWith('eyJ'))headers.Authorization='Bearer '+key;
   const res=await fetch(url+path,{method,headers,...(body===undefined?{}:{body:JSON.stringify(body)})});
   const raw=await res.text();let data;try{data=raw?JSON.parse(raw):null;}catch{data=null;}
-  if(!res.ok){const msg=data?.message||data?.msg||'';const safe=['NO_WALLET','ALREADY_OWNED','INVALID_ITEM','INSUFFICIENT','NOT_OWNED','ROOM_UNAVAILABLE','ROOM_FULL','ROOM_LIMIT','INVALID_ROOM','INVALID_GAME','NOT_MEMBER','NOT_READY','TEAMS_REQUIRED'];throw new ApiError(safe.includes(msg)?msg:(res.status===401?'SESSION':res.status===429?'LIMIT':'REQUEST'),res.status===401?401:res.status===429?429:400);}
+  if(!res.ok){const msg=data?.message||data?.msg||'';const safe=['NO_WALLET','ALREADY_OWNED','INVALID_ITEM','INSUFFICIENT','NOT_OWNED','ROOM_UNAVAILABLE','ROOM_FULL','ROOM_LIMIT','INVALID_ROOM','INVALID_GAME','NOT_MEMBER','NOT_READY','TEAMS_REQUIRED','INVALID_NICKNAME','NAME_UNAVAILABLE'];throw new ApiError(safe.includes(msg)?msg:(res.status===401?'SESSION':res.status===429?'LIMIT':'REQUEST'),res.status===401?401:res.status===429?429:400);}
   return data;
 }
 const rpc=(name:string,args:Record<string,unknown>)=>api('/rest/v1/rpc/'+name,serverKey,'POST',args);
@@ -52,6 +52,10 @@ Deno.serve(async req=>{
     }
     const item=(s:unknown)=>{if(typeof s!=='string'||!/^[a-z0-9-]{1,64}$/.test(s))throw new ApiError('INVALID_ITEM');return s;};
     if(data.action==='buy')return json(await rpc('arena_buy',{p_user_id:uid,p_kind:'cosmetic',p_item_id:item(data.item)}));
+    if(data.action==='customize'){
+      if(typeof data.first!=='string'||typeof data.second!=='string'||data.first.length>20||data.second.length>20)throw new ApiError('INVALID_NICKNAME');
+      return json({nickname:await rpc('arena_customize',{p_user_id:uid,p_character_id:item(data.character),p_first:data.first,p_second:data.second})});
+    }
     if(data.action==='select')return json(await rpc('arena_select_character',{p_user_id:uid,p_character_id:item(data.character)}));
     if(data.action==='equip')return json(await rpc('arena_equip',{p_user_id:uid,p_character_id:item(data.character),p_item_id:item(data.item)}));
     return json({error:'ACTION'},400);
