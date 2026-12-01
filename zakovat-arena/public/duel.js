@@ -1,3 +1,4 @@
+import {avatar,characters,characterId} from '/avatar.js';
 const base='https://odwlpldmbpharllbtnvk.supabase.co';
 const key="sb_publishable_VOxt3HLKiilJuAUV-bYt7w_NLxUZYkw";
 const $=id=>document.getElementById(id);
@@ -38,7 +39,7 @@ function render(v){
  $('roomCode').textContent=v.code;$('statusText').textContent=t[v.status]||t.error;
  $('players').replaceChildren(...v.players.map(p=>{
   const card=el('div','','duel-player'+(p.me?' me':''));
-  card.append(el('strong',p.nickname+(p.me?' · '+t.you:'')),el('p',(p.owner?t.owner+' · ':'')+(v.status==='waiting'?(p.ready?t.readyStatus:t.waitStatus):t.score)),el('div',String(p.score),'duel-score'));return card;
+  const identity=el('div','','duel-identity'), info=el('div');info.append(el('strong',p.nickname+(p.me?' · '+t.you:'')),el('p',characters[characterId(p.character)]+' · '+t.level+' '+(p.level||1)));identity.append(avatar(p.character,'duel-portrait'),info);card.append(identity,el('p',(p.owner?t.owner+' · ':'')+(v.status==='waiting'?(p.ready?t.readyStatus:t.waitStatus):t.score)),el('div',String(p.score),'duel-score'));return card;
  }));
  $('waitingActions').hidden=v.status!=='waiting';const me=v.players.find(p=>p.me);
  $('ready').textContent=me?.ready?t.notReady:t.ready;$('start').hidden=!v.owner;$('start').disabled=v.players.length!==2||!v.players.every(p=>p.ready);
@@ -59,7 +60,7 @@ $('start').onclick=()=>run(async()=>{if(room)render(await api({action:'start',ro
 $('copy').onclick=()=>run(async()=>{if(room){await navigator.clipboard.writeText(room.code);notice(t.copied)}});
 $('exit').onclick=()=>run(async()=>{if(room){await api({action:'leave',room:room.id});clearRoom()}});
 $('again').onclick=()=>run(async()=>{if(room){await api({action:'leave',room:room.id});clearRoom()}});
-$('rank').onclick=()=>run(async()=>{const ranks=await api({action:'leaderboard'});$('ranking').replaceChildren(...(ranks.length?ranks.map((p,i)=>{const row=el('div','','rank-row');row.append(el('span',String(i+1)),el('span',p.nickname+' · '+t.level+' '+p.level),el('strong',p.xp+' '+t.xp));return row}):[el('p',t.rankEmpty)]))});
+$('rank').onclick=()=>run(async()=>{const ranks=await api({action:'leaderboard'});$('ranking').replaceChildren(...(ranks.length?ranks.map((p,i)=>{const row=el('div','','rank-row');const identity=el('div','','rank-identity');identity.append(avatar(p.character,'rank-portrait'),el('span',p.nickname+' · '+t.level+' '+p.level));row.append(el('span',String(i+1)),identity,el('strong',p.xp+' '+t.xp));return row}):[el('p',t.rankEmpty)]))});
 setInterval(()=>{if(room?.status==='playing'&&room.question){const ms=Math.max(0,deadline-performance.now());$('clock').textContent=Math.ceil(ms/1000)+' '+t.seconds;$('progress').value=ms}},200);
 setInterval(()=>{if(session&&room&&['waiting','playing'].includes(room.status)&&!document.hidden)run(async()=>render(await api({action:'state',room:room.id})),{silent:true})},3000);
-if(session?.access_token){$('rankPanel').hidden=false;$('lobby').hidden=false;const saved=sessionStorage.getItem(roomKey);if(saved)await run(async()=>render(await api({action:'state',room:saved})),{silent:true});}else{$('authNeeded').hidden=false}
+if(session?.access_token){$('rankPanel').hidden=false;$('lobby').hidden=false;const saved=sessionStorage.getItem(roomKey);if(saved)await run(async()=>render(await api({action:'state',room:saved})),{silent:true});$('rank').click();}else{$('authNeeded').hidden=false}
