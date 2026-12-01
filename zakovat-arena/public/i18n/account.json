@@ -1,7 +1,7 @@
 {
   "home": "← O‘yinlar",
   "title": "Shaxsiy kabinet",
-  "intro": "Ism, telefon yoki elektron pochta talab qilinmaydi. Tasodifiy akkaunt kodi va parol bilan kiring.",
+  "intro": "Haqiqiy ism, telefon yoki elektron pochta talab qilinmaydi. Qahramon va o‘yin laqabini tanlang.",
   "signupTitle": "Yangi akkaunt",
   "saveCode": "Akkaunt kodini xavfsiz joyda saqlang. Bu kod sizning kirish nomingiz.",
   "newCodeLabel": "Akkaunt kodi",
@@ -44,5 +44,43 @@
     "ten-wins": "O‘nta g‘alaba",
     "level-10": "Professional"
   },
-  "duelLink": "Onlayn duel"
+  "duelLink": "Onlayn duel",
+  "nameTitle": "Qahramonim va o‘yin laqabim",
+  "nameHelp": "Ikki xavfsiz so‘zdan laqab tuzing. Bu nom duel va reytingda ko‘rinadi. Tizim takrorlanmas kod qo‘shadi. Qahramonni tanlaganda laqab ham saqlanadi.",
+  "firstLabel": "Birinchi so‘z",
+  "secondLabel": "Ikkinchi so‘z",
+  "saveName": "Laqabni saqlash",
+  "namePreview": "Yangi laqab",
+  "invalidName": "Faqat ro‘yxatdagi xavfsiz so‘zlarni tanlang.",
+  "nameUnavailable": "Laqabni hozir saqlab bo‘lmadi. Qayta urinib ko‘ring.",
+  "wearing": "Kiydirilgan buyumlar",
+  "noItems": "Hozircha kiyim tanlanmagan",
+  "nameFirst": [
+    "Ziyrak",
+    "Jasur",
+    "Chaqqon",
+    "Zukko",
+    "Quvnoq",
+    "Mohir",
+    "Epchil",
+    "Yorqin",
+    "Sokin",
+    "Dono",
+    "Botir",
+    "Kuchli"
+  ],
+  "nameSecond": [
+    "Lochin",
+    "Burgut",
+    "Tulpor",
+    "Bars",
+    "Qoplon",
+    "Sher",
+    "Kapalak",
+    "Yulduz",
+    "Qalqon",
+    "Chaqmoq",
+    "Kometa",
+    "Ajdar"
+  ]
 }
