@@ -18,7 +18,7 @@
   "shopTitle": "Virtual do‘kon",
   "achievementsTitle": "Yutuqlar",
   "footer": "Zakovat Arena · Sinov bosqichi. Haqiqiy pul ishlatilmaydi.",
-  "pilot": "Akkaunt bilan o‘yinlarni yakunlab tanga va XP to‘plang. Sinov limiti: 24 soatda 40 ta o‘yin boshlash. Multiplayer hali ulanmagan.",
+  "pilot": "Yakka o‘yinlar va matematik duel orqali tanga va XP to‘plang. Do‘stlaringiz bilan xona kodi orqali bellashing.",
   "coins": "Tanga",
   "xp": "XP",
   "level": "Daraja",
@@ -43,5 +43,6 @@
     "first-win": "Birinchi g‘alaba",
     "ten-wins": "O‘nta g‘alaba",
     "level-10": "Professional"
-  }
+  },
+  "duelLink": "Onlayn duel"
 }
