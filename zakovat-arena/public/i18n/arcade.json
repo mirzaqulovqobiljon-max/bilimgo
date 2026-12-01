@@ -83,5 +83,10 @@
   "duelLink": "Onlayn duel",
   "duelTitle": "⚔ Do‘stingiz bilan bellashing",
   "duelIntro": "Xona yarating, kodni ulashing va 5 raundli matematik duelda g‘olib bo‘ling.",
-  "duelPlay": "Duelga kirish"
+  "duelPlay": "Duelga kirish",
+  "sceneA": "Birinchi tasvir",
+  "sceneB": "Ikkinchi tasvir",
+  "mathDescription": "5 ta misolni yeching va tezkor javoblar uchun ball yig‘ing.",
+  "buildPreview": "Qurilishning 3D-uslubdagi ko‘rinishi",
+  "activeTarget": "Faol nishon"
 }
