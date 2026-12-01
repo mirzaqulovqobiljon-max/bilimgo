@@ -2,7 +2,7 @@
   "brand": "ZAKOVAT ARENA",
   "subtitle": "O‘YINLAR OLAMI",
   "title": "O‘ynang. Sinang. G‘alaba qozoning.",
-  "intro": "Yettita mustaqil o‘yin va matematik mashq. Har bir natija serverda hisoblanadi.",
+  "intro": "Yettita mustaqil o‘yin va matematik mashq. Akkaunt bilan o‘ynang va mukofot yig‘ing.",
   "catalog": "O‘yinlar katalogi",
   "practice": "Matematik mashq",
   "play": "O‘ynash",
@@ -47,7 +47,7 @@
     "build": "Budjet doirasida poydevor, devor, eshik va derazali uy quring.",
     "targets": "Fantastik robot nishonlarini lazer bilan uring. 24 raundda kamida 12 ta nishon."
   },
-  "footer": "Sinov relizi · Yakka o‘yin · Akkaunt va onlayn xonalar hali ulanmagan.",
+  "footer": "Sinov relizi · Yakka o‘yin · Akkaunt bilan tanga va XP · Multiplayer hali ulanmagan.",
   "ropeColors": [
     "Qizil",
     "Ko‘k",
@@ -72,5 +72,12 @@
     "Tog‘",
     "Velosiped"
   ],
-  "accountLink": "Shaxsiy kabinet"
+  "accountLink": "Shaxsiy kabinet",
+  "reward": "Mukofot",
+  "coins": "tanga",
+  "noReward": "Bu natija uchun mukofot yo‘q",
+  "dailyLimit": "24 soatlik 40 ta o‘yin boshlash limiti tugadi.",
+  "loginAgain": "Akkauntga qayta kiring.",
+  "expiredGame": "O‘yin sessiyasi tugagan. Qaytadan boshlang.",
+  "conflict": "O‘yin holati o‘zgardi. Qaytadan oching."
 }
