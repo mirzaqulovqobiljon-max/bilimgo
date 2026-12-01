@@ -1,0 +1,114 @@
+{
+  "sky-isles": {
+    "index.html": {
+      "<html lang=\"en\">": "<html lang=\"uz\">",
+      "<title>Sky Isles</title>": "<title>Osmondagi orollar — Zakovat Arena</title>",
+      "<span>Chimes</span>": "<span>Qo‘ng‘iroqlar</span>",
+      ">JUMP</button>": ">SAKRA</button>",
+      "<h1>SKY ISLES</h1>": "<h1>OSMONDAGI OROLLAR</h1>",
+      "a dream above the clouds": "bulutlar ustidagi sarguzasht",
+      "tap to begin": "boshlash uchun bosing",
+      "gathering clouds": "yuklanmoqda",
+      "<a href=\"https://github.com/stas4000/sky-isles\" target=\"_blank\" rel=\"noopener\">Source on GitHub</a>": "<span>Zakovat Arena · Mahalliy sinov</span>",
+      "href=\"/LICENSE\"": "href=\"./LICENSE\""
+    },
+    "src/main.js": {
+      "Boing! Hold jump to glide": "Parvoz qilish uchun sakrash tugmasini ushlab turing",
+      "The chimes fall silent… follow the mural order": "Qo‘ng‘iroqlar jim bo‘ldi… rasmdagi tartibni kuzating",
+      "A portal shimmers open on the home isle!": "Bosh orolda portal ochildi!",
+      "Move closer to ring this chime": "Qo‘ng‘iroqqa yaqinlashing",
+      "The star isle — a quiet reward among the stars": "Yulduzlar oroliga xush kelibsiz",
+      "Find the five chimes — the mural shows their song": "Beshta qo‘ng‘iroqni toping va rasmdagi tartibda chaling",
+      "chime rings —": "qo‘ng‘irog‘i chalindi —"
+    }
+  },
+  "pocket-peak": {
+    "index.html": {
+      "<html lang=\"en\">": "<html lang=\"uz\">",
+      "<title>Pocket Peak — A little 3D adventure</title>": "<title>Sarguzashtli orol — Zakovat Arena</title>",
+      "A LITTLE 3D ADVENTURE": "3D SARGUZASHT",
+      "SMALL WORLD. BIG LITTLE ADVENTURE.": "KICHIK OROL. KATTA SARGUZASHT.",
+      "Pocket<br /><span>Peak.</span>": "Sehrli<br /><span>orol.</span>",
+      "A whole adventure.": "Ajoyib sarguzasht.",
+      "An itty-bitty island.": "Kichik, sirli orol.",
+      "Let’s play": "O‘ynash",
+      "Find the 3 star fragments": "3 ta yulduz parchasini toping",
+      "Follow the gold coins. Go a little higher.": "Oltin tangalar izidan yuqoriga chiqing.",
+      "YOUR LITTLE ADVENTURE": "SIZNING SARGUZASHTINGIZ",
+      "Keep exploring": "Davom etish",
+      "Start a fresh adventure": "Qaytadan boshlash",
+      "COINS FOUND": "TOPILGAN TANGALAR",
+      "YOUR TIME": "SARFLANGAN VAQT",
+      "One more adventure": "Yana o‘ynash",
+      "Stay a little longer": "Orolni o‘rganish",
+      ">JUMP<small>": ">SAKRA<small>",
+      "<button class=\"primary-button\" onclick=\"location.reload()\">Try again ↻</button>": "<a class=\"primary-button\" href=\"./\">Qayta urinish ↻</a>"
+    },
+    "src/ui.ts": {
+      "Claim the summit star!": "Cho‘qqidagi yulduzni oling!",
+      "Find the 3 star fragments": "3 ta yulduz parchasini toping",
+      "The star is waiting at the very top.": "Yulduz eng yuqorida kutmoqda.",
+      "Follow the gold coins. Go a little higher.": "Oltin tangalar izidan yuqoriga chiqing.",
+      "A new personal best. Nice little adventure!": "Yangi shaxsiy rekord!",
+      "Personal best ·": "Shaxsiy rekord ·",
+      "Unmute sound": "Ovozni yoqish",
+      "Mute sound": "Ovozni o‘chirish"
+    }
+  },
+  "domino-topple": {
+    "index.html": {
+      "<html lang=\"en\">": "<html lang=\"uz\">",
+      "<title>Domino Topple</title>": "<title>Domino muhandisi — Zakovat Arena</title>"
+    },
+    "src/ui/Menu.tsx": {
+      "← Back": "← Orqaga",
+      "<h1>Levels</h1>": "<h1>Bosqichlar</h1>",
+      "Domino <span>Topple</span>": "Domino <span>muhandisi</span>",
+      "'Continue' : 'Play'": "'Davom etish' : 'O‘ynash'",
+      "\n          Levels\n": "\n          Bosqichlar\n",
+      "\n          Sandbox\n": "\n          Erkin qurish\n",
+      "\n          How to play\n": "\n          Qanday o‘ynaladi\n",
+      "\n          Settings\n": "\n          Sozlamalar\n",
+      "stars collected": "yulduz yig‘ildi"
+    }
+  },
+  "tilt-maze": {
+    "index.html": {
+      "<html lang=\"en\">": "<html lang=\"uz\">",
+      "<title>Tilt Maze</title>": "<title>3D labirint — Zakovat Arena</title>",
+      ">Tilt Maze</h1>": ">3D labirint</h1>",
+      "Tilt your phone to roll the marble to the green ring. Shake hard and it jumps &mdash; maybe right off the board.": "Telefonni ehtiyotkor qiyalatib sharni yashil halqaga yetkazing. Sensor ishlamasa ekrandan boshqaring.",
+      "No phone? Use the arrow keys or WASD, Space to jump, Esc to pause, or drag the board.": "Yo‘nalish tugmalari yoki WASD bilan boshqaring, Space — sakrash, Esc — to‘xtatish. Ekranni surish ham mumkin.",
+      ">Play</button>": ">O‘ynash</button>",
+      ">Levels</button>": ">Bosqichlar</button>",
+      ">Endless</button>": ">Cheksiz</button>",
+      ">Settings</button>": ">Sozlamalar</button>",
+      ">Levels</h2>": ">Bosqichlar</h2>",
+      ">Settings</h2>": ">Sozlamalar</h2>",
+      ">Back</button>": ">Orqaga</button>",
+      ">Paused</h2>": ">To‘xtatildi</h2>",
+      ">Resume</button>": ">Davom etish</button>",
+      ">Retry</button>": ">Qaytadan</button>",
+      ">Menu</button>": ">Menyu</button>",
+      ">Level complete</h2>": ">Bosqich yakunlandi</h2>",
+      ">Next level</button>": ">Keyingi bosqich</button>",
+      ">Time</span>": ">Vaqt</span>",
+      ">Falls</span>": ">Tushishlar</span>",
+      ">Sensitivity <output": ">Sezgirlik <output",
+      ">Invert tilt</span>": ">Qiyalikni teskari qilish</span>",
+      ">Loading&hellip;</p>": ">Yuklanmoqda&hellip;</p>"
+    },
+    "src/main.js": {
+      "'Maze cleared'": "'Labirint yakunlandi'",
+      "`Level ${id} complete`": "`${id}-bosqich yakunlandi`",
+      "'New maze'": "'Yangi labirint'",
+      "'Next level'": "'Keyingi bosqich'",
+      "'Loading…'": "'Yuklanmoqda…'",
+      "'Checking motion sensors…'": "'Harakat sensorlari tekshirilmoqda…'",
+      "'Hold your phone the way you want to play…'": "'Telefonni qulay holatda tuting…'"
+    },
+    "src/ui/screens.js": {
+      "'New best!'": "'Yangi rekord!'"
+    }
+  }
+}

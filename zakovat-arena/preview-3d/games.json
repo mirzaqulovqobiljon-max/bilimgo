@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sky-isles",
+    "repo": "stas4000/sky-isles",
+    "commit": "efdc8a8bc1b76a36222a22f5a211fee859fc84f7",
+    "license": "MIT",
+    "title": "Osmondagi orollar",
+    "description": "To‘qqizta uchar orolni o‘rganing, beshta qo‘ng‘iroqni to‘g‘ri tartibda chaling va yulduzli orolga o‘ting.",
+    "control": "WASD yoki virtual joystik; Space — sakrash; E — qo‘ng‘iroq.",
+    "engine": "Three.js"
+  },
+  {
+    "id": "pocket-peak",
+    "repo": "mattias800/pocket-peak",
+    "commit": "0a2737c12a6f4b155fb5dbfd4d4cee3d4ca4dc70",
+    "license": "MIT",
+    "title": "Sarguzashtli orol",
+    "description": "Uchta yulduz parchasi va 15 tangani toping, orol cho‘qqisiga chiqing.",
+    "control": "WASD / joystik, Space / sakrash; Q/E — kamera.",
+    "engine": "Three.js / TypeScript"
+  },
+  {
+    "id": "domino-topple",
+    "repo": "ronpicard/domino-topple",
+    "commit": "88512cd9bf46a1297c30887990bee967823cfe1e",
+    "license": "MIT",
+    "title": "Domino muhandisi",
+    "description": "15 bosqichda dominolar, ko‘priklar, richaglar va sharlar yordamida zanjirli harakat yarating.",
+    "control": "Detalni tanlang va stolga joylang; GO — fizikani ishga tushirish.",
+    "engine": "Three.js / React / Rapier"
+  },
+  {
+    "id": "tilt-maze",
+    "repo": "tiennm99dev/tilt-maze",
+    "commit": "e0ff3794b0a6a9e32b0277c02962ff6c7e8f767e",
+    "license": "Apache-2.0",
+    "title": "3D labirint",
+    "description": "Sharni yashil halqagacha olib boring. O‘nta bosqich va tasodifiy labirintlar.",
+    "control": "Telefonni ehtiyotkor qiyalating yoki sensor bo‘lmasa ekran orqali boshqaring; WASD ham ishlaydi.",
+    "engine": "Three.js / Rapier"
+  }
+]
