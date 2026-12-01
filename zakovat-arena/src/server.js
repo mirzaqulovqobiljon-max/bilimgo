@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { createSession, snapshot, submit, next } from './games/math.js';
 import {createArcade,snapshotArcade,moveArcade} from './games/arcade.js';
 const arcadeSessions=new Map();
-const assets = new Map([['/', ['index.html','text/html']], ['/math',['math.html','text/html']], ['/arena.js',['arena.js','text/javascript']], ['/arena.css',['arena.css','text/css']], ['/i18n/arcade.json',['i18n/arcade.json','application/json']], ['/app.js',['app.js','text/javascript']], ['/style.css',['style.css','text/css']], ['/i18n/uz.json',['i18n/uz.json','application/json']]]);
+const assets = new Map([['/', ['index.html','text/html']], ['/math',['math.html','text/html']], ['/arena.js',['arena.js','text/javascript']], ['/arena.css',['arena.css','text/css']], ['/i18n/arcade.json',['i18n/arcade.json','application/json']], ['/game-api.js',['game-api.js','text/javascript']], ['/app.js',['app.js','text/javascript']], ['/style.css',['style.css','text/css']], ['/i18n/uz.json',['i18n/uz.json','application/json']]]);
 const sessions = new Map();
 const TTL = 30 * 60 * 1000;
 function send(res, status, body) { res.writeHead(status, {'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store'}); res.end(JSON.stringify(body)); }
@@ -17,7 +17,7 @@ async function readJson(req) {
 }
 export function createServer() {
   return http.createServer(async (req,res) => {
-    res.setHeader('X-Content-Type-Options','nosniff'); res.setHeader('Referrer-Policy','no-referrer'); res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
+    res.setHeader('X-Content-Type-Options','nosniff'); res.setHeader('Referrer-Policy','no-referrer'); res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://odwlpldmbpharllbtnvk.supabase.co; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
     const path = new URL(req.url, 'http://localhost').pathname;
     try {
       if (req.method === 'GET' && assets.has(path)) {
