@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);
 const t=await fetch('/i18n/arcade.json').then(r=>r.json());
 const icons=['🔍','🧩','🔢','🪢','🏎️','🏠','🎯'],scene=['🌳','🏡','🚗','☀️','☁️','🌷','⛰️','🚲'],colors=['#ff6479','#55c8ff','#4ee6a1','#ffd467','#c68aff'];
 const shapes=[[[0,0]],[[0,0],[0,1]],[[0,0],[1,0]],[[0,0],[0,1],[1,0]],[[0,0],[0,1],[0,2]],[[0,0],[1,0],[2,0]],[[0,0],[0,1],[1,0],[1,1]]];
-for(const id of ['subtitle','title','intro','practice','back','restart','footer'])$(id).textContent=t[id];$('catalogTitle').textContent=t.catalog;
+for(const id of ['subtitle','title','intro','practice','back','restart','footer','accountLink'])$(id).textContent=t[id];$('catalogTitle').textContent=t.catalog;
 function el(tag,cls='',text=''){const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;return e;}
 function button(text,fn,cls='',label=text){const b=el('button',cls,text);b.type='button';b.setAttribute('aria-label',label);b.addEventListener('click',fn);return b;}
 for(const [i,id] of Object.keys(t.gameNames).entries()){const tile=el('article','tile');tile.append(el('div','cover',icons[i]),el('h3','',t.gameNames[id]),el('p','',t.descriptions[id]),button(t.play,()=>start(id),'primary',t.gameNames[id]+' — '+t.play));$('catalog').append(tile);}
