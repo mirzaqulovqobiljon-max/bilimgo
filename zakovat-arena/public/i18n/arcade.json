@@ -47,7 +47,7 @@
     "build": "Budjet doirasida poydevor, devor, eshik va derazali uy quring.",
     "targets": "Fantastik robot nishonlarini lazer bilan uring. 24 raundda kamida 12 ta nishon."
   },
-  "footer": "Sinov relizi · Yakka o‘yin · Akkaunt bilan tanga va XP · Multiplayer hali ulanmagan.",
+  "footer": "Sinov relizi · Yakka o‘yin · Tanga va XP · 1v1 matematik duel",
   "ropeColors": [
     "Qizil",
     "Ko‘k",
@@ -79,5 +79,9 @@
   "dailyLimit": "24 soatlik 40 ta o‘yin boshlash limiti tugadi.",
   "loginAgain": "Akkauntga qayta kiring.",
   "expiredGame": "O‘yin sessiyasi tugagan. Qaytadan boshlang.",
-  "conflict": "O‘yin holati o‘zgardi. Qaytadan oching."
+  "conflict": "O‘yin holati o‘zgardi. Qaytadan oching.",
+  "duelLink": "Onlayn duel",
+  "duelTitle": "⚔ Do‘stingiz bilan bellashing",
+  "duelIntro": "Xona yarating, kodni ulashing va 5 raundli matematik duelda g‘olib bo‘ling.",
+  "duelPlay": "Duelga kirish"
 }
