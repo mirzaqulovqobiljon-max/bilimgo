@@ -30,3 +30,16 @@ function render(){const s=state;if(!s)return; $('gameTitle').textContent=t.gameN
 setInterval(()=>{if(state&&!state.done&&['race','targets'].includes(state.id)&&!busy)move({type:'tick'});},250);
 window.addEventListener('keydown',e=>{if(state?.id==='race'&&!state.done&&!e.repeat&&['ArrowLeft','ArrowRight','ArrowDown'].includes(e.key)){e.preventDefault();move({lane:e.key==='ArrowDown'?1:Math.max(0,Math.min(2,state.lane+(e.key==='ArrowLeft'?-1:1)))});}});
 const saved=sessionStorage.getItem('arena_session');if(saved){token=saved;busy=true;try{state=await api('/api/arcade/state');$('home').hidden=true;$('game').hidden=false;render();}catch{sessionStorage.removeItem('arena_session');token='';}finally{busy=false;}}
+
+// Mahalliy 3D sinov havolasi faqat kompyuter yoki xususiy LAN manzilida ko‘rinadi.
+const localHost=location.hostname;
+const octets=localHost.split('.').map(Number);
+const privateIPv4=/^\d{1,3}(\.\d{1,3}){3}$/.test(localHost)&&octets.every(n=>n>=0&&n<=255)&&(
+ octets[0]===10||octets[0]===127||(octets[0]===192&&octets[1]===168)||(octets[0]===172&&octets[1]>=16&&octets[1]<=31));
+if(location.protocol==='http:'&&(localHost==='localhost'||privateIPv4)){
+ $('threeDTitle').textContent=t.threeDTitle;
+ $('threeDIntro').textContent=t.threeDIntro;
+ $('threeDLink').textContent=t.threeDLink;
+ $('threeDLink').href='http://'+localHost+':3080/';
+ $('threeDPreview').hidden=false;
+}

@@ -88,5 +88,8 @@
   "sceneB": "Ikkinchi tasvir",
   "mathDescription": "5 ta misolni yeching va tezkor javoblar uchun ball yig‘ing.",
   "buildPreview": "Qurilishning 3D-uslubdagi ko‘rinishi",
-  "activeTarget": "Faol nishon"
+  "activeTarget": "Faol nishon",
+  "threeDTitle": "Yangi 3D sarguzashtlar",
+  "threeDIntro": "To‘rtta original 3D o‘yinni mahalliy sinov serverida oching. Avval npm run preview:3d buyrug‘i bilan serverni ishga tushiring.",
+  "threeDLink": "3D sinov maydoni"
 }
