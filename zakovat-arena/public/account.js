@@ -33,5 +33,5 @@ async function run(fn){if(busy)return;busy=true;notice('');try{await fn();}catch
 $('copyCode').onclick=()=>run(async()=>{await navigator.clipboard.writeText($('newCode').value);notice(t.copied);});
 $('signup').onsubmit=e=>{e.preventDefault();run(async()=>{const code=$('newCode').value;const password=$('newPass').value;await request('/functions/v1/arena-account',{action:'signup',code,password});$('code').value=code;$('newPass').value='';notice(t.created);$('signup').hidden=true;});};
 $('login').onsubmit=e=>{e.preventDefault();run(async()=>{const code=$('code').value.trim();const pass=$('password').value;$('password').value='';await login(code,pass);await load();});};
-$('logout').onclick=()=>run(async()=>{const token=session?.access_token;save(null);showAuth();if(token)try{await request('/auth/v1/logout',{},token);}catch{}});
+$('logout').onclick=()=>run(async()=>{const token=session?.access_token;save(null);sessionStorage.removeItem('arena_session');showAuth();if(token)try{await request('/auth/v1/logout',{},token);}catch{}});
 if(session)run(load);
