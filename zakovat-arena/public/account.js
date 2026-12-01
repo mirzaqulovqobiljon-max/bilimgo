@@ -2,7 +2,7 @@ const URL_BASE='https://odwlpldmbpharllbtnvk.supabase.co';
 const KEY="sb_publishable_VOxt3HLKiilJuAUV-bYt7w_NLxUZYkw";
 const $=id=>document.getElementById(id);
 const t=await fetch('/i18n/account.json').then(r=>r.json());
-for(const id of ['home','title','intro','signupTitle','saveCode','newCodeLabel','copyCode','newPassLabel','create','recovery','loginTitle','codeLabel','passwordLabel','enter','logout','charactersTitle','shopTitle','achievementsTitle','footer','pilot'])$(id).textContent=t[id];
+for(const id of ['home','duelLink','title','intro','signupTitle','saveCode','newCodeLabel','copyCode','newPassLabel','create','recovery','loginTitle','codeLabel','passwordLabel','enter','logout','charactersTitle','shopTitle','achievementsTitle','footer','pilot'])$(id).textContent=t[id];
 const generated=crypto.randomUUID().replaceAll('-','').slice(0,16);
 $('newCode').value=generated;
 let session=null,busy=false,profile=null;
@@ -33,5 +33,5 @@ async function run(fn){if(busy)return;busy=true;notice('');try{await fn();}catch
 $('copyCode').onclick=()=>run(async()=>{await navigator.clipboard.writeText($('newCode').value);notice(t.copied);});
 $('signup').onsubmit=e=>{e.preventDefault();run(async()=>{const code=$('newCode').value;const password=$('newPass').value;await request('/functions/v1/arena-account',{action:'signup',code,password});$('code').value=code;$('newPass').value='';notice(t.created);$('signup').hidden=true;});};
 $('login').onsubmit=e=>{e.preventDefault();run(async()=>{const code=$('code').value.trim();const pass=$('password').value;$('password').value='';await login(code,pass);await load();});};
-$('logout').onclick=()=>run(async()=>{const token=session?.access_token;save(null);sessionStorage.removeItem('arena_session');showAuth();if(token)try{await request('/auth/v1/logout',{},token);}catch{}});
+$('logout').onclick=()=>run(async()=>{const token=session?.access_token;save(null);sessionStorage.removeItem('arena_session');sessionStorage.removeItem('arena-duel-room-v1');showAuth();if(token)try{await request('/auth/v1/logout',{},token);}catch{}});
 if(session)run(load);
