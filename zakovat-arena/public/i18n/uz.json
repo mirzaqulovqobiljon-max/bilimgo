@@ -1,6 +1,6 @@
 {
-  "phase": "Sinov relizi",
-  "kicker": "TA’LIMIY GAMING",
+  "phase": "Sinov versiyasi",
+  "kicker": "TA’LIMIY O‘YINLAR",
   "heading": "Bilimingni arenada sinab ko‘r!",
   "intro": "Matematik arenada 5 ta topshiriq. Javob va ball serverda tekshiriladi.",
   "start": "Matematik arenani boshlash",
@@ -37,5 +37,6 @@
   "dailyLimit": "24 soatlik 40 ta o‘yin boshlash limiti tugadi.",
   "loginAgain": "Akkauntga qayta kiring.",
   "expiredGame": "O‘yin sessiyasi tugagan. Qaytadan boshlang.",
-  "conflict": "O‘yin holati o‘zgardi. Qaytadan oching."
+  "conflict": "O‘yin holati o‘zgardi. Qaytadan oching.",
+  "xp": "tajriba (XP)"
 }

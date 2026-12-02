@@ -2,9 +2,9 @@
   "brand": "ZAKOVAT ARENA",
   "subtitle": "O‘YINLAR OLAMI",
   "title": "O‘ynang. Sinang. G‘alaba qozoning.",
-  "intro": "Yettita mustaqil o‘yin va matematik mashq. Akkaunt bilan o‘ynang va mukofot yig‘ing.",
+  "intro": "12 ta o‘yin olami: mantiqiy mashqlar, matematik duel va 3D sarguzashtlar.",
   "catalog": "O‘yinlar katalogi",
-  "practice": "Matematik mashq",
+  "practice": "Matematik arena",
   "play": "O‘ynash",
   "back": "← Katalog",
   "restart": "Qaytadan",
@@ -47,7 +47,7 @@
     "build": "Budjet doirasida poydevor, devor, eshik va derazali uy quring.",
     "targets": "Fantastik robot nishonlarini lazer bilan uring. 24 raundda kamida 12 ta nishon."
   },
-  "footer": "Sinov relizi · Yakka o‘yin · Tanga va XP · 1v1 matematik duel",
+  "footer": "Sinov versiyasi · Yakka o‘yin · Tanga va tajriba · Ikki kishilik matematik duel",
   "ropeColors": [
     "Qizil",
     "Ko‘k",
@@ -83,5 +83,16 @@
   "duelLink": "Onlayn duel",
   "duelTitle": "⚔ Do‘stingiz bilan bellashing",
   "duelIntro": "Xona yarating, kodni ulashing va 5 raundli matematik duelda g‘olib bo‘ling.",
-  "duelPlay": "Duelga kirish"
+  "duelPlay": "Duelga kirish",
+  "sceneA": "Birinchi tasvir",
+  "sceneB": "Ikkinchi tasvir",
+  "mathDescription": "5 ta misolni yeching va tezkor javoblar uchun ball yig‘ing.",
+  "buildPreview": "Qurilishning hajmli ko‘rinishi",
+  "activeTarget": "Faol nishon",
+  "threeDTitle": "Yangi 3D sarguzashtlar",
+  "threeDIntro": "To‘rtta original 3D o‘yinni mahalliy sinov serverida oching. Avval npm run preview:3d buyrug‘i bilan serverni ishga tushiring.",
+  "threeDLink": "3D sinov maydoni",
+  "xp": "tajriba (XP)",
+  "web3DTitle": "3D sarguzashtlar",
+  "web3DHelp": "To‘rtta haqiqiy 3D o‘yin. Yangi oynada, yakka mashq rejimida ochiladi. Bu o‘yinlar hozircha umumiy tanga, tajriba va multiplayer tizimiga ulanmagan."
 }

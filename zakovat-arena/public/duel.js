@@ -50,7 +50,7 @@ function render(v){
  }
  $('result').hidden=v.status!=='finished'&&v.status!=='closed';if(v.status==='finished'||v.status==='closed'){
   $('resultTitle').textContent=v.status==='closed'?t.closed:v.result?.won?t.victory:t.participated;
-  $('reward').textContent=v.status==='closed'?'':v.result?t.reward+' +'+v.result.coins+' '+t.coins+', +'+v.result.xp+' XP':t.noReward;
+  $('reward').textContent=v.status==='closed'?'':v.result?t.reward+' +'+v.result.coins+' '+t.coins+', +'+v.result.xp+' '+t.xp:t.noReward;
  }
 }
 $('create').onclick=()=>run(async()=>render(await api({action:'create'})));

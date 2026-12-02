@@ -1,0 +1,19 @@
+{
+  "characters": {
+    "titan": "Titan",
+    "phoenix": "Qaqnus",
+    "shadow": "Soya",
+    "cyber": "Kiber",
+    "nova": "Yangi yulduz",
+    "storm": "Bo‘ron"
+  },
+  "items": {
+    "blue-frame": "Ko‘k profil ramkasi",
+    "storm-shoes": "Bo‘ron poyabzali",
+    "cyber-mask": "Kiber niqob",
+    "nova-aura": "Yulduz shu’lasi",
+    "neon-armor": "Neon zirh",
+    "fire-wings": "Olovli qanot"
+  },
+  "unknownItem": "Buyum"
+}

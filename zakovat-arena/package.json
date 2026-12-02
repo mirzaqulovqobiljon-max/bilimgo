@@ -1,6 +1,6 @@
 {
   "name": "zakovat-arena",
-  "version": "0.6.0",
+  "version": "0.8.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -8,7 +8,10 @@
   },
   "scripts": {
     "start": "node src/server.js",
-    "check": "node --check src/server.js && node --check src/games/arcade.js && node --check src/games/math.js && node --check public/arena.js && node --check public/app.js && node --check public/account.js && node --check public/game-api.js && node --check public/duel.js && node --check public/avatar.js",
-    "test": "node --test"
+    "check": "node --check src/server.js && node --check src/games/arcade.js && node --check src/games/math.js && node --check public/arena.js && node --check public/app.js && node --check public/account.js && node --check public/game-api.js && node --check public/duel.js && node --check public/avatar.js && node --check public/game-art.js && node --check scripts/prepare-3d.mjs && node --check scripts/serve-3d.mjs && node --check preview-3d/preview.js && node --check scripts/publish-3d.mjs",
+    "test": "node --test",
+    "prepare:3d": "node scripts/prepare-3d.mjs",
+    "preview:3d": "node scripts/serve-3d.mjs",
+    "build:netlify": "npm run check && npm test && npm run prepare:3d && node scripts/check-3d-package.mjs && node scripts/publish-3d.mjs"
   }
 }
