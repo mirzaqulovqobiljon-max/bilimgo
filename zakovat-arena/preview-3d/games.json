@@ -26,7 +26,7 @@
     "license": "MIT",
     "title": "Domino muhandisi",
     "description": "15 bosqichda dominolar, ko‘priklar, richaglar va sharlar yordamida zanjirli harakat yarating.",
-    "control": "Detalni tanlang va stolga joylang; GO — fizikani ishga tushirish.",
+    "control": "Detalni tanlang va stolga joylang; BOSHLASH — zanjirli harakatni ishga tushirish.",
     "engine": "Three.js / React / Rapier"
   },
   {

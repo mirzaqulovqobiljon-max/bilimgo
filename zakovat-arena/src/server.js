@@ -7,6 +7,7 @@ const arcadeSessions=new Map();
 const assets = new Map([['/', ['index.html','text/html']], ['/math',['math.html','text/html']], ['/arena.js',['arena.js','text/javascript']], ['/arena.css',['arena.css','text/css']], ['/i18n/arcade.json',['i18n/arcade.json','application/json']], ['/game-api.js',['game-api.js','text/javascript']], ['/app.js',['app.js','text/javascript']], ['/style.css',['style.css','text/css']], ['/i18n/uz.json',['i18n/uz.json','application/json']]]);
 for(const [file,type] of [['duel.html','text/html'],['duel.css','text/css'],['duel.js','text/javascript'],['i18n/duel.json','application/json'],['account.html','text/html'],['account.css','text/css'],['account.js','text/javascript'],['i18n/account.json','application/json']])assets.set('/'+file,[file,type]);
 assets.set('/game-art.js',['game-art.js','text/javascript']);
+assets.set('/i18n/characters.json',['i18n/characters.json','application/json']);
 assets.set('/avatar.js',['avatar.js','text/javascript']);
 for(const id of ['titan','phoenix','shadow','cyber','nova','storm'])assets.set('/avatars/'+id+'.svg',['avatars/'+id+'.svg','image/svg+xml']);
 const sessions = new Map();
@@ -27,7 +28,7 @@ export function createServer() {
       if (req.method === 'GET' && assets.has(path)) {
         const [file,type] = assets.get(path); const body = await readFile(new URL(`../public/${file}`, import.meta.url)); res.writeHead(200, {'Content-Type':`${type}; charset=utf-8`,'Cache-Control':'no-cache'}); return res.end(body);
       }
-      if (req.method === 'GET' && path === '/api/health') return send(res,200,{ok:true,version:'0.7.0',storage:'memory'});
+      if (req.method === 'GET' && path === '/api/health') return send(res,200,{ok:true,version:'0.8.0',storage:'memory'});
       if (req.method === 'POST' && path === '/api/arcade') {
         const now=Date.now();for(const [k,v] of arcadeSessions)if(now-v.createdAt>TTL)arcadeSessions.delete(k);
         if(arcadeSessions.size>=300)return send(res,429,{error:'LIMIT'});

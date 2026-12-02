@@ -18,9 +18,9 @@
   "shopTitle": "Virtual do‘kon",
   "achievementsTitle": "Yutuqlar",
   "footer": "Zakovat Arena · Sinov bosqichi. Haqiqiy pul ishlatilmaydi.",
-  "pilot": "Yakka o‘yinlar va matematik duel orqali tanga va XP to‘plang. Do‘stlaringiz bilan xona kodi orqali bellashing.",
+  "pilot": "Yakka o‘yinlar va matematik duel orqali tanga va tajriba ochkosi to‘plang. Do‘stlaringiz bilan xona kodi orqali bellashing.",
   "coins": "Tanga",
-  "xp": "XP",
+  "xp": "Tajriba (XP)",
   "level": "Daraja",
   "owned": "Sizniki",
   "choose": "Tanlash",
@@ -42,7 +42,7 @@
   "achievements": {
     "first-win": "Birinchi g‘alaba",
     "ten-wins": "O‘nta g‘alaba",
-    "level-10": "Professional"
+    "level-10": "Mohir o‘yinchi"
   },
   "duelLink": "Onlayn duel",
   "nameTitle": "Qahramonim va o‘yin laqabim",
@@ -82,5 +82,6 @@
     "Chaqmoq",
     "Kometa",
     "Ajdar"
-  ]
+  ],
+  "achievement": "Yutuq"
 }

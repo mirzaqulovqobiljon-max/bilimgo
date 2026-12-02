@@ -26,5 +26,5 @@ export async function gameRequest(path,method='GET',data,token=''){
  const v=await call('/functions/v1/arena-game',body,await access());
  if(start)return {...v,token:'a:'+v.token};return v;
 }
-export function rewardText(s,t){const r=s?.reward;return r?' · '+(r.awarded?t.reward+' +'+r.earned_coins+' '+t.coins+', +'+r.earned_xp+' XP':t.noReward):'';}
+export function rewardText(s,t){const r=s?.reward;return r?' · '+(r.awarded?t.reward+' +'+r.earned_coins+' '+t.coins+', +'+r.earned_xp+' '+(t.xp||'XP'):t.noReward):'';}
 export function errorText(e,t){return ({DAILY_LIMIT:t.dailyLimit,SESSION:t.loginAgain,SESSION_EXPIRED:t.expiredGame,CONFLICT:t.conflict})[e.message]||t.error;}
