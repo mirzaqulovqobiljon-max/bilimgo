@@ -1,0 +1,49 @@
+name: Arena 3D offline package
+on:
+  push:
+    branches: [arena-3d-v08]
+    paths:
+      - 'zakovat-arena/**'
+      - '.github/workflows/arena-3d-package.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arena-3d-package-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  package:
+    if: github.ref == 'refs/heads/arena-3d-v08'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    defaults:
+      run:
+        working-directory: zakovat-arena
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.15.0'
+      - name: Check Arena
+        run: npm run check && npm test
+      - name: Build four pinned games
+        run: npm run prepare:3d
+      - name: Verify all four local routes and assets
+        run: node scripts/check-3d-package.mjs
+      - name: Create offline package
+        run: |
+          mkdir -p "$RUNNER_TEMP/arena-3d-offline/scripts" "$RUNNER_TEMP/arena-3d-offline/.arena-3d"
+          cp -R .arena-3d/dist "$RUNNER_TEMP/arena-3d-offline/.arena-3d/"
+          cp -R preview-3d third-party-licenses "$RUNNER_TEMP/arena-3d-offline/"
+          cp scripts/serve-3d.mjs "$RUNNER_TEMP/arena-3d-offline/scripts/"
+          cp offline-3d/START-WINDOWS.cmd offline-3d/START-LINUX.sh offline-3d/README.txt "$RUNNER_TEMP/arena-3d-offline/"
+          cd "$RUNNER_TEMP/arena-3d-offline"
+          zip -q -r "$RUNNER_TEMP/Zakovat-Arena-3D.zip" .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Zakovat-Arena-3D-offline
+          path: ${{ runner.temp }}/Zakovat-Arena-3D.zip
+          if-no-files-found: error
+          retention-days: 14
