@@ -229,7 +229,7 @@
     },
     "src/ui/CoachMark.tsx": {
       "Finish the row to the Goal, then press GO": "Qatorni maqsadgacha uzaytiring, keyin BOSHLASH tugmasini bosing",
-      "Skip": "O‘tkazib yuborish"
+      "\n          Skip\n": "\n          O‘tkazib yuborish\n"
     },
     "src/ui/statusHint.ts": {
       "Keep it on the table.": "Detalni stol ustida saqlang.",
