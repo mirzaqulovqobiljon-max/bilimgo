@@ -43,3 +43,25 @@ if(location.protocol==='http:'&&(localHost==='localhost'||privateIPv4)){
  $('threeDLink').href='http://'+localHost+':3080/';
  $('threeDPreview').hidden=false;
 }
+
+/* Nashr qilingan 3D o‘yinlar faqat haqiqiy yig‘ilmalar mavjud bo‘lsa ko‘rinadi. */
+try{
+ const response=await fetch('/games/catalog.json',{credentials:'omit'});
+ if(response.ok){
+  const games=await response.json();
+  const allowed=new Set(['sky-isles','pocket-peak','domino-topple','tilt-maze']);
+  if(Array.isArray(games)&&games.length===4&&new Set(games.map(g=>g.id)).size===4&&games.every(g=>allowed.has(g.id)&&typeof g.title==='string'&&typeof g.description==='string')){
+   $('web3DTitle').textContent=t.web3DTitle;
+   $('web3DHelp').textContent=t.web3DHelp;
+   for(const g of games){
+    const tile=el('article','tile');
+    const image=el('div','cover');image.append(cover(({ 'sky-isles':'difference','pocket-peak':'race','domino-topple':'blocks','tilt-maze':'numbers'})[g.id]));
+    const link=el('a','primary web3d-play',t.play);
+    link.href='/games/'+g.id+'/';link.target='_blank';link.rel='noopener noreferrer';
+    tile.append(image,el('h3','',g.title),el('p','',g.description),el('p','',g.control),link);
+    $('web3DCatalog').append(tile);
+   }
+   $('web3D').hidden=false;$('threeDPreview').hidden=true;
+  }
+ }
+}catch{/* Mahalliy asosiy serverda 3D server alohida ishlaydi. */}

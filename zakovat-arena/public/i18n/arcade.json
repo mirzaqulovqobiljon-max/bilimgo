@@ -2,7 +2,7 @@
   "brand": "ZAKOVAT ARENA",
   "subtitle": "O‘YINLAR OLAMI",
   "title": "O‘ynang. Sinang. G‘alaba qozoning.",
-  "intro": "Sakkizta mustaqil o‘yin va matematik duel. Hisobingiz bilan o‘ynang va mukofot yig‘ing.",
+  "intro": "12 ta o‘yin olami: mantiqiy mashqlar, matematik duel va 3D sarguzashtlar.",
   "catalog": "O‘yinlar katalogi",
   "practice": "Matematik arena",
   "play": "O‘ynash",
@@ -92,5 +92,7 @@
   "threeDTitle": "Yangi 3D sarguzashtlar",
   "threeDIntro": "To‘rtta original 3D o‘yinni mahalliy sinov serverida oching. Avval npm run preview:3d buyrug‘i bilan serverni ishga tushiring.",
   "threeDLink": "3D sinov maydoni",
-  "xp": "tajriba (XP)"
+  "xp": "tajriba (XP)",
+  "web3DTitle": "3D sarguzashtlar",
+  "web3DHelp": "To‘rtta haqiqiy 3D o‘yin. Yangi oynada, yakka mashq rejimida ochiladi. Bu o‘yinlar hozircha umumiy tanga, tajriba va multiplayer tizimiga ulanmagan."
 }

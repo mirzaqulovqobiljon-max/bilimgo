@@ -16,7 +16,7 @@ export function applyTranslations(source,patches,label='') {
   return source;
 }
 function run(command,args,cwd,{capture=false}={}){
-  const r=spawnSync(command,args,{cwd,stdio:capture?['ignore','pipe','inherit']:'inherit',encoding:'utf8',env:{...process.env,CI:'1'}});
+  const r=spawnSync(command,args,{cwd,stdio:capture?['ignore','pipe','inherit']:'inherit',encoding:'utf8',env:{...Object.fromEntries(Object.entries(process.env).filter(([k])=>/^(PATH|HOME|USERPROFILE|SYSTEMROOT|WINDIR|COMSPEC|TEMP|TMP|TMPDIR|APPDATA|LOCALAPPDATA|LANG|LC_ALL|SSL_CERT_FILE|SSL_CERT_DIR|NODE_EXTRA_CA_CERTS)$/i.test(k))),CI:'1',GIT_TERMINAL_PROMPT:'0'}});
   if(r.error)throw r.error;
   if(r.status!==0)throw new Error(command+' bajarilmadi: '+r.status);
   return r.stdout?.trim();
