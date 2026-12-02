@@ -191,7 +191,9 @@
       "Press GO to run the chain reaction": "Zanjirli harakatni boshlash",
       "Slow-mo": "Sekin",
       "Running…": "Harakat davom etmoqda…",
-      "Stop the run": "Harakatni to‘xtatish"
+      "Stop the run": "Harakatni to‘xtatish",
+      "<PlayIcon /> GO": "<PlayIcon /> BOSHLASH",
+      "<StopIcon /> STOP": "<StopIcon /> TO‘XTATISH"
     },
     "src/ui/ResultCard.tsx": {
       "'Goal!'": "'Maqsadga yetildi!'",
